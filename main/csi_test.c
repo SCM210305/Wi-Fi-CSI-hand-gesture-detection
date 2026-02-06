@@ -38,7 +38,7 @@ void wifi_init_sta(void)
 
     wifi_config_t wifi_config = {
         .sta = {
-            .ssid = "WIFI SSID",
+            .ssid = "WIFI SSI",
             .password = "PASSWD",
         },
     };
